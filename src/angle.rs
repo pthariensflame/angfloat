@@ -44,6 +44,7 @@ impl Add for Angle4 {
 }
 
 impl AddAssign for Angle4 {
+    #[inline]
     fn add_assign(&mut self, other: Self) {
         *self = *self + other;
     }
@@ -59,6 +60,7 @@ impl Sub for Angle4 {
 }
 
 impl SubAssign for Angle4 {
+    #[inline]
     fn sub_assign(&mut self, other: Self) {
         *self = *self - other;
     }
